@@ -1,0 +1,14 @@
+*.class
+
+/target/
+
+# Package Files #
+*.jar
+*.war
+*.ear
+
+.settings/
+.project
+.classpath
+config.bat
+node_modules
